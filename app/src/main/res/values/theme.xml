@@ -1,0 +1,13 @@
+<resources>
+    <color name="sheet">#FBF8F0</color>
+    <string name="app_name">AI 日报</string>
+    <style name="DailyTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#B53721</item>
+        <item name="android:windowBackground">#FBF8F0</item>
+        <item name="android:statusBarColor">#FBF8F0</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">#151925</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+</resources>

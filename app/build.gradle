@@ -1,0 +1,24 @@
+apply plugin: 'com.android.application'
+
+android {
+    namespace 'com.ruiye.aidaily'
+    compileSdk 34
+    packagingOptions { jniLibs { useLegacyPackaging = true } }
+
+    defaultConfig {
+        applicationId 'com.ruiye.aidaily'
+        minSdk 24
+        targetSdk 34
+        versionCode 2
+        versionName '1.1.0'
+        testInstrumentationRunner 'android.test.InstrumentationTestRunner'
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+dependencies {
+    implementation files('libs/jsoup-1.22.2.jar')
+    implementation 'com.google.mlkit:translate:17.0.3'
+}
